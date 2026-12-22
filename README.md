@@ -23,6 +23,8 @@ Manually reviewing multiple resumes can be time-consuming. This project aims to 
 ## Project Files
 - Resume_Screening_Using_RAG_System_Project.ipynb – Main project implementation.
 - Resume RAG.txt – System prompt.
+- ground truths.txt – Reference answers used for evaluation.
+- questions.txt – Sample questions used to test the system.
 
 ## How It Works
 1. Resume documents are processed.
