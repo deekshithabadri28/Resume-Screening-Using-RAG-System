@@ -31,4 +31,5 @@ Manually reviewing multiple resumes can be time-consuming. This project aims to 
 4. The system generates answers using the retrieved information.
 
 ## Note
-The original resume dataset is not included in this repository to protect candidate privacy.
+- Replace the empty OPENAI_API_KEY value in the notebook with your own OpenAI API key before running the cells.
+- The original resume dataset is not included to protect candidate privacy.
